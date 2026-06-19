@@ -30,7 +30,7 @@ Run the application using the Maven Wrapper from the project root directory:
 ```bash
 $env:JAVA_HOME = "C:\Program Files\Java\jdk-21.0.11"; .\mvnw spring-boot:run
 ```
-*Note: The application is configured to run on port **8081** to avoid conflict with other services running on port 8080.*
+
 
 ---
 
